@@ -7,11 +7,9 @@ Aug 23 03:40:22 PM  convert-im6.q16: unable to read font `helvetica' @ error/ann
 Aug 23 03:40:22 PM  convert-im6.q16: non-conforming drawing primitive definition `text' @ error/draw.c/RenderMVGContent/4301
 ```
 ### Solução
-#### Local
-```
-scp Downloads/Helvetica-Font/Helvetica.ttf srv-cjidqi337aks7381kdbg@ssh.oregon.render.com:~/.fonts
-```
 #### Servidor
-```
-fc-cache -f -v
-```
+Instalado as dependências
+- libfreetype6-dev 
+- gsfonts 
+- libmagickwand-dev 
+- imagemagick
