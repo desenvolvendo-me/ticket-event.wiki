@@ -52,3 +52,11 @@ Um slider que permanece estático até que o usuário interaja, clicando nas set
 ![image](https://github.com/desenvolvendo-me/ticket-event/assets/43866953/9cc85157-e89d-4bcf-8493-504a251405e2)
 
 
+## Seção "Seja um Criador de Conteúdo na Nossa Plataforma!"
+
+Uma seção que convida o infoprodutor a utilizar a plataforma.
+Um exemplo de conteúdo da seção poderia ser algo como:
+- _"Na nossa plataforma, proporcionamos um ambiente inovador para você compartilhar seu conhecimento e alcançar um público global."_
+
+Exemplo:
+![image](https://github.com/desenvolvendo-me/ticket-event/assets/43866953/283391f3-95bd-4061-87d5-a0f368237289)
