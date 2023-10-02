@@ -28,6 +28,7 @@ No nosso caso podemos utilizar conceitos como:
 - **Sorteios**: Nossa plataforma permite a realização de sorteios justos e transparentes entre os participantes. Integrando-se aos eventos, os sorteios podem ser baseados nos números dos eTickets, garantido também que apenas os que concluíram com determinada nota possam ser sorteados.
 
 ** Exemplos: **
+
 Udemy:
 
 ![image](https://github.com/desenvolvendo-me/ticket-event/assets/43866953/372aac05-7d61-47fb-a47a-578a25756c42)
