@@ -6,7 +6,7 @@ Seção de destaque na página inicial que captura a atenção dos visitantes im
 Transmitir a mensagem principal da sua plataforma de forma clara e atrativa.
 Normalmente uma imagem que ocupa a largura total da tela e possui um chamado para ação (CTA) para incentivar os visitantes a agir, como se inscrever, fazer um teste gratuito ou saber mais sobre a plataforma.
 
-**Exemplos:**
+**Exemplos**
 
 - Udemy
 
