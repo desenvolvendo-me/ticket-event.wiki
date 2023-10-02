@@ -1,62 +1,42 @@
 # Página inicial
 
-## Barra de Navegação
-- Logo
-- Input de Busca de Eventos: 
-  - Um campo de busca que permite aos usuários procurar eventos.
-- Botões de Login e Cadastro:
-  - Botões distintos para direcionar usuários para as páginas de login e cadastro.
-  - Para usuários já logados, pode ser exibido o nome do usuário ou um ícone de perfil com opções relacionadas à conta.
+## Hero section
+Deve ter Título Impactante, por exemplo, "Transforme suas Ideias em Eventos Inesquecíveis" ou "Mude vidas compartilhando seu conhecimento".
+Seção de destaque na página inicial que captura a atenção dos visitantes imediatamente. 
+Transmitir a mensagem principal da sua plataforma de forma clara e atrativa.
+Normalmente uma imagem que ocupa a largura total da tela e possui um chamado para ação (CTA) para incentivar os visitantes a agir, como se inscrever, fazer um teste gratuito ou saber mais sobre a plataforma.
 
-Exemplos simples seriam:
+**Exemplos:**
 
-**Udemy:**
-![image](https://github.com/desenvolvendo-me/ticket-event/assets/43866953/d16ff89f-6c14-4d62-95c4-cf2420822cf3)
+- Udemy
 
-ou também
+![image](https://github.com/desenvolvendo-me/ticket-event/assets/43866953/a14e8e31-3127-4387-b824-e3bd481035dc)
 
-**Eventbrite:**
-![image](https://github.com/desenvolvendo-me/ticket-event/assets/43866953/b2e37643-ac36-4ece-b33b-5521694fad18)
+- Coursera
 
-## Slider automático
+![image](https://github.com/desenvolvendo-me/ticket-event/assets/43866953/d3eb8265-3fe2-4429-81e9-0fd5d2f56fe7)
 
-Logo abaixo da Navbar um Slider que gira automaticamente com 3 slides cada um com conteúdo que faz sentido com o propósito da plataforma.
-Exemplos de conteúdos poderiam ser:
+## Proposta Única de Valor (PUV):
+Destacar os diferenciais da plataforma, como facilidade de uso, funcionalidades, personalização de eventos, segurança dos dados e suporte ao cliente. Expor o que torna a plataforma única em comparação com outras no mercado.
 
-**1. "Descubra"**
+No nosso caso podemos utilizar conceitos como: 
 
-- Título: Descubra um Mundo de Eventos Excitantes.
-- Descrição: Explore uma variedade de eventos, desde workshops educativos até festivais de música incríveis.
-- CTA: "Comece a Descobrir" - Leve-me aos Eventos!
+- **eTickets**: Possibilidade  dos infoprodutor de utilizar ingressos digitais com informações detalhadas sobre o evento e o participante.
+- **Vídeos**: Prepare sua apresentação, aulas ou eventos proporcionando experiencia online para os participantes.
+- **Questionários**: Se desejar, questionários personalizados para seu conteúdo podem ser criados para avaliar a compreensão ou engajamento do seu público.
+- **Certificados**: Gere certificados digitais para os participantes que completam o seu conteúdo com sucesso.
+- **Sorteios**: Nossa plataforma permite a realização de sorteios justos e transparentes entre os participantes. Integrando-se aos eventos, os sorteios podem ser baseados nos números dos eTickets, garantido também que apenas os que concluíram com determinada nota possam ser sorteados.
 
-**2. "A Plataforma para Todos os Eventos"**
+** Exemplos: **
+Udemy:
 
-- Título: Sua Plataforma Definitiva para Todos os Eventos
-- Descrição: Não importa o tipo de evento que você está procurando - educacional, cultural, esportivo ou social - nossa plataforma tem tudo. Somos o lar de uma diversidade de eventos, todos criados para enriquecer sua vida e expandir seus horizontes.
-- CTA: "Explorar Eventos" - Descubra Mais!
+![image](https://github.com/desenvolvendo-me/ticket-event/assets/43866953/372aac05-7d61-47fb-a47a-578a25756c42)
 
-**3. "Explorando Conhecimento que se Transformam Vidas"**
+Cvent:
 
-- Título: Explorando Conhecimento, Transformando Vidas
-- Descrição: Acreditamos no poder do aprendizado e na magia dos encontros. Cada evento em nossa plataforma é uma oportunidade para aprender algo novo, conhecer pessoas incríveis e transformar sua perspectiva de mundo. Estamos aqui para enriquecer sua jornada de vida.
-- CTA: "Comece sua Jornada" - Saiba Mais!
+![image](https://github.com/desenvolvendo-me/ticket-event/assets/43866953/7775c591-b9df-476a-a23b-338f52f525b6)
 
-Exemplo de Slider com proposta semelhante:
-![image](https://github.com/desenvolvendo-me/ticket-event/assets/43866953/7fa6fb17-2fb9-4473-8894-4f27fe2b5451)
+Meetup:
 
-## Slider estático/interativo
+![image](https://github.com/desenvolvendo-me/ticket-event/assets/43866953/20d864dc-c97f-42f0-9c20-e4142c581eb1)
 
-Um slider que permanece estático até que o usuário interaja, clicando nas setas de navegação ou nos pontos indicadores para alterar os itens. Seu conteúdo seriam cards que cada um represente os eventos disponíveis e que ao clicar no card o usuário será direcionado à página do evento. Esse tipo de de slider é muito utilizado em sites de cursos. Uma detalhe que pode ser interessante é manter presente neste slide até eventos já encerrados porque um usuário ao perceber que perdeu um evento que era de seu interesse pode se tornar um revisitante do site para não perder uma próxima oportunidade.
-
-**Um exemplo de slider estático do site da udemy:**
-![image](https://github.com/desenvolvendo-me/ticket-event/assets/43866953/9cc85157-e89d-4bcf-8493-504a251405e2)
-
-
-## Seção "Seja um Criador de Conteúdo na Nossa Plataforma!"
-
-Uma seção que convida o infoprodutor a utilizar a plataforma.
-Um exemplo de conteúdo da seção poderia ser algo como:
-- _"Na nossa plataforma, proporcionamos um ambiente inovador para você compartilhar seu conhecimento e alcançar um público global."_
-
-Exemplo:
-![image](https://github.com/desenvolvendo-me/ticket-event/assets/43866953/283391f3-95bd-4061-87d5-a0f368237289)
