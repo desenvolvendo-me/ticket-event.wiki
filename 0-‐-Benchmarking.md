@@ -4,7 +4,3 @@ Aqui ficaram as plataformas nossa daram ideias para a criação da nossa platafo
 - https://lp.elainneourives.com.br/holocine01
 ## Página do Evento
 - https://www.holococriacao.com.br/holocine
-
-
-## Possível Plataforma
-- https://vturb.com.br/
