@@ -12,7 +12,7 @@ Aqui ficarão as plataformas que darão ideias para a criação da nossa platafo
 ## Páginas do Ticket
 
 **PEGUE SEU INGRESSO!**
-- @@@@@@
+- TODO
 
 **Download**
 - https://www.dio.me/certificate/CDC4639F/share
