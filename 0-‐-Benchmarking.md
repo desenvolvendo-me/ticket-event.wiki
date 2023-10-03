@@ -1,7 +1,26 @@
 # Plataformas
 Aqui ficarão as plataformas que darão ideias para a criação da nossa plataforma
+
 ## Página de Aulas
 - https://lp.elainneourives.com.br/holocine01
+
 ## Página do Evento
 - https://www.holococriacao.com.br/holocine
 - https://www.eventbrite.com.br/e/conexao-empresario-tickets-716018078347
+- https://www.meetup.com/pt-BR/women-who-code-recife/events/296361475/
+
+## Páginas do Ticket
+
+**PEGUE SEU INGRESSO!**
+- @@@@@@
+
+**Download**
+- https://www.dio.me/certificate/CDC4639F/share
+- https://www.udemy.com/certificate/UC-e905b307-4dfb-4fa2-abda-dd08432f8137/
+
+
+## Páginas do Certificado
+
+**Download**
+- https://www.dio.me/certificate/13526B6D/share
+- https://www.udemy.com/certificate/UC-e905b307-4dfb-4fa2-abda-dd08432f8137/
