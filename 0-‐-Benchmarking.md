@@ -28,3 +28,4 @@ Aqui ficarão as plataformas que darão ideias para a criação da nossa platafo
 
 ## Páginas de questionário
 - https://www.survio.com/survey/d/I7G4A6P3T6R7N5S5Q
+- https://pt.surveymonkey.com/r/V3JLZBD
