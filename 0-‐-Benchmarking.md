@@ -25,6 +25,7 @@ Aqui ficarão as plataformas que darão ideias para a criação da nossa platafo
 **Download**
 - https://www.dio.me/certificate/13526B6D/share
 - https://www.udemy.com/certificate/UC-e905b307-4dfb-4fa2-abda-dd08432f8137/
+- https://drive.google.com/file/d/1q_CWj1D32CEtVHVrV5VSqIN8mCzH_tVn/view?usp=drive_link
 
 ## Páginas de questionário
 - https://www.survio.com/survey/d/I7G4A6P3T6R7N5S5Q
