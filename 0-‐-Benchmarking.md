@@ -6,7 +6,7 @@ Aqui ficarão as plataformas que darão ideias para a criação da nossa platafo
 
 ## Página do Evento
 - https://www.holococriacao.com.br/holocine
-- https://www.eventbrite.com.br/e/conexao-empresario-tickets-716018078347
+- https://www.eventbrite.com.br/e/alta-performance-pessoal-e-profissional-tickets-726968330847?aff=ehometext
 - https://www.meetup.com/pt-BR/women-who-code-recife/events/296361475
 - https://www.sympla.com.br/evento-online/curso-online-o-desenvolvimento-na-primeira-infancia/2175822
 
